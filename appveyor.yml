@@ -39,7 +39,7 @@ build:
 deploy:
 - provider: NuGet
   api_key:
-    secure: Uo7CPuWmHt9BB49i4vuSd8cWPsefRAcXr146r5k1KEkqMnj9bELiF0Rv6ysTcGIP
+    secure: Sji8uiGT79wTMYSmCAcPVAPQspqOMiFFyY4StQQNgmh04Cbg75eiGWMv1vBZaBYy
   skip_symbols: false
   artifact: /.*\.nupkg/
 
