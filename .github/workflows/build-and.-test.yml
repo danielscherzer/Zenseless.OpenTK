@@ -102,4 +102,4 @@ jobs:
       run: dotnet pack --configuration Release
 
     - name: Publish package
-      Srun: dotnet nuget push **/bin/Release/*.nupkg
+      run: dotnet nuget push **/bin/Release/*.nupkg
