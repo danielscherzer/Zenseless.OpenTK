@@ -97,3 +97,9 @@ jobs:
         asset_path: ./${{env.releaseName}}
         asset_name: ${{env.releaseName}}
         asset_content_type: application/zip
+
+    - name: Create package
+      run: dotnet pack --configuration Release
+
+    - name: Publish package
+      Srun: dotnet nuget push **/bin/Release/*.nupkg
