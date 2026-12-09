@@ -47,7 +47,7 @@ jobs:
       run: dotnet build ${{env.BUILD_ARGS}} --configuration Debug
 
     - name: Test
-      run: dotnet test --no-build
+      run: dotnet test --filter "TestCategory!=OpenGL" --no-build
 
     - name: Build release
       run: dotnet build ${{env.BUILD_ARGS}} --configuration Release
